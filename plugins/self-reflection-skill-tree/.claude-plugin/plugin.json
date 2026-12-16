@@ -1,9 +1,0 @@
-{
-  "name": "self-reflection-skill-tree",
-  "version": "1.0.0",
-  "description": "Builds an interactive, video-game-style skill tree from what Claude knows about you, plus a cover image and a short reflection video in 1:1, 4:5, 9:16 and 16:9.",
-  "author": { "name": "hyrsystems-a" },
-  "repository": "https://github.com/hyrsystems-a/Claude-Skill-Tree",
-  "license": "MIT",
-  "keywords": ["self-reflection", "skill-tree", "career", "video"]
-}
