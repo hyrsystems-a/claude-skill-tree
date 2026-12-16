@@ -1,0 +1,16 @@
+{
+  "name": "claude-skill-tree",
+  "owner": { "name": "hyrsystems-a" },
+  "metadata": { "description": "Turn your Claude history into an interactive skill tree for self-reflection." },
+  "plugins": [
+    {
+      "name": "self-reflection-skill-tree",
+      "source": "./plugins/self-reflection-skill-tree",
+      "description": "Builds an interactive, video-game-style skill tree from what Claude knows about you, plus a cover image and a short reflection video in 1:1, 4:5, 9:16 and 16:9.",
+      "version": "1.0.0",
+      "author": { "name": "hyrsystems-a" },
+      "license": "MIT",
+      "keywords": ["self-reflection", "skill-tree", "career", "video"]
+    }
+  ]
+}
