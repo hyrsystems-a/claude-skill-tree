@@ -21,15 +21,17 @@ If you've been using Claude as a sounding board for a while, it knows a lot abou
 **Claude (web or desktop):** go to Customize → Plugins → Add → Add marketplace, and enter:
 
 ```
-hyrsystems-a/Claude-Skill-Tree
+hyrsystems-a/claude-skill-tree
 ```
 
 **Claude Code:**
 
 ```
-/plugin marketplace add hyrsystems-a/Claude-Skill-Tree
+/plugin marketplace add hyrsystems-a/claude-skill-tree
 /plugin install self-reflection-skill-tree@claude-skill-tree
 ```
+
+**Or upload it directly:** click **Code → Download ZIP** on this page, then in Claude go to Customize → Plugins → Add → Upload a plugin and choose the zip.
 
 ## Use it
 
@@ -54,7 +56,7 @@ Then use it to reflect. Ask Claude:
 ## What's inside
 
 ```
-plugins/self-reflection-skill-tree/skills/self-reflection-skill-tree/
+skills/self-reflection-skill-tree/
 ├── SKILL.md                  instructions Claude follows
 ├── assets/tree_template.html interactive tree engine
 ├── assets/motion_template.html  video page (edit text and timings in CONFIG)
