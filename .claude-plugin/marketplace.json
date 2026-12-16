@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "self-reflection-skill-tree",
-      "source": "./plugins/self-reflection-skill-tree",
+      "source": "./",
       "description": "Builds an interactive, video-game-style skill tree from what Claude knows about you, plus a cover image and a short reflection video in 1:1, 4:5, 9:16 and 16:9.",
       "version": "1.0.0",
       "author": { "name": "hyrsystems-a" },
